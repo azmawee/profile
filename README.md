@@ -7,6 +7,7 @@
 ex-BNM, ex-CIMB, berperisai siber, berkod terbuka, berjejak bumi
 
 **Automation · AI · Cybersecurity** itu fokus saya sekarang.
+Portfolio projek: [azmawee.github.io](https://azmawee.github.io).
 Sebelum ni saya bekerja dalam keselamatan siber dan kejuruteraan
 Unix/FreeBSD selama lebih 25 tahun.
 
@@ -19,6 +20,8 @@ Unix/FreeBSD selama lebih 25 tahun.
 Saya bersara dari **Bank Negara Malaysia (BNM)** pada tahun 2024 selaku jurutera *Cyber Security Threat Intelligence*. Sebelum itu, lebih dua dekad saya habiskan dalam bidang IT - bermula dari support sistem, mendalami kejuruteraan Unix/FreeBSD, dan akhirnya ke threat intelligence di bank pusat.
 
 Sekarang saya fokus pada tiga perkara: **Automation, AI, dan Cybersecurity**. Saya gemar membina tool dan automasi kecil-kecil yang ringkas, boleh diguna semula, dan tak bergantung pada macam-macam dependency. Bagi saya, perisian yang paling baik ialah yang buat satu benda dengan elok dan jalan di atas pelayan yang dah ada.
+
+Automasi yang saya bina saya tulis sendiri, tanpa bantuan AI.
 
 Dan di luar dunia IT, saya juga seorang **peniaga emas sambilan** serta **penyimpan emas fizikal**.
 
@@ -74,6 +77,7 @@ Penghujung kerjaya saya sandang jawatan **Threat Intelligence Engineer** di Bank
 
 | Repo | Penerangan| Bahasa |
 |---|---|---|
+| [**myhoneypot**](https://github.com/azmawee/myhoneypot) | Data honeypot awam untuk statistik, peta dan penyelidikan keselamatan. Live di [freebsd.my/serangan](https://freebsd.my/serangan). | JavaScript |
 | [**notegrit**](https://github.com/azmawee/notegrit) [![Stars](https://img.shields.io/github/stars/azmawee/notegrit?style=social)](https://github.com/azmawee/notegrit) | Editor teks **plain-text** untuk Windows 10/11, satu fail **16 KB** `.exe`. Tiada runtime, tiada .NET, tiada Electron, pure x86 assembly. Buka pantas, ingat tema gelap dan zoom, kira perkataan live, edit fail besar, installer assembly sendiri. Lesen BSD-2-Clause. | Assembly |
 | [**EmperorReborn**](https://github.com/azmawee/EmperorReborn) [![Stars](https://img.shields.io/github/stars/azmawee/EmperorReborn?style=social)](https://github.com/azmawee/EmperorReborn) | Main **Emperor: Battle for Dune** atas Windows 10/11 dengan widescreen 16:9 sebenar, fullscreen, dan multiplayer berfungsi. Launcher dan patcher open-source untuk RTS Westwood. | C |
 | [**maui-web-explorer**](https://github.com/azmawee/maui-web-explorer) | File explorer PHP dalam **satu fail** je. Zero dependency, tak payah database. Stream fail besar dengan resume (HTTP Range), sokong symlink, ada preview media. Jalan atas Apache, Nginx, atau mana-mana pelayan PHP. Lesen BSD-2-Clause. | PHP |
@@ -92,6 +96,7 @@ Penghujung kerjaya saya sandang jawatan **Threat Intelligence Engineer** di Bank
 ![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?logo=lua&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-6E4C13?logo=assemblyscript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-D22128?logo=apachetomcat&logoColor=white)
@@ -122,11 +127,17 @@ fingerprint 8BF7 D0AF CA45 5313 A3BF  ACFB B90B 66C7 712D AA69
 
 ### Link
 
+- 🗂️ [azmawee.github.io](https://azmawee.github.io) - portfolio projek
 - 🌐 [azmawee.freebsd.my](https://azmawee.freebsd.my) - blog peribadi
 - 🐡 [freebsd.my](https://freebsd.my) - komuniti FreeBSD Malaysia
 - [seni.freebsd.my](https://seni.freebsd.my/) - buku FreeBSD
 - 💬 GitHub: [@azmawee](https://github.com/azmawee)
+- 💼 LinkedIn: [tengku-azmawee](https://my.linkedin.com/in/tengku-azmawee-a51637306)
 - 📘 Facebook: [facebook.com/maui512gbram](https://www.facebook.com/maui512gbram)
+- 📸 Instagram: [@maui512gbram](https://www.instagram.com/maui512gbram/)
+- 🧵 Threads: [@maui512gbram](https://www.threads.com/@maui512gbram)
+- 𝕏 X: [@maui_mybsd](https://x.com/maui_mybsd)
+- 🎵 TikTok: [@azmawee](https://www.tiktok.com/@azmawee)
 
 <div align="center">
 
